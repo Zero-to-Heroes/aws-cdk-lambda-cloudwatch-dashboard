@@ -60,6 +60,12 @@ export const lambdaDefinitions = [
 		'name': 'api-simulate-battlegrounds-battle-2',
 		'invocations': 94955.0,
 	},
+	// The Rust simulator (template.rust.yaml): takes over the TypeScript one's traffic as the apps update
+	{
+		'id': 'SimulateBgsBattleRustStac-SimulateBgsBattleFunctio-c7hwGJboOSF1',
+		'name': 'api-simulate-battlegrounds-battle-rust',
+		'invocations': 0,
+	},
 	{
 		'id': 'UserArenaRewardsStack-RetrieveArenaRewardsFunction-yu1culDYtDZb',
 		'name': 'api-retrieve-arena-rewards-2',
